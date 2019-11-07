@@ -1,4 +1,4 @@
-<a href="KRb computer control">Home</a>
+<a href="Home">Home</a>
 <ul>
   <li>Labrad</li>
     <ul>
