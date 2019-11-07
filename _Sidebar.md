@@ -5,5 +5,10 @@
     </ul>
   <li>Servers</li>
   <li>Clients</li>
+    <ul>
+      <li>Main Window</li>
+      <li>Sequencer control</li>
+      <li>Electrode control</li>
+    </ul>
 </ul>
 
