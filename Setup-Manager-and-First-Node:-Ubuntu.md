@@ -1,4 +1,4 @@
-This is a quick guide to setting up the Labrad manager and your first node.
+This is a quick guide to setting up the Labrad manager and your first node on Ubuntu.
 
 Currently, the Labrad manager is setup and running on the main control computer ("bialkali"). In the unfortunate event that this computer dies, these instructions should be sufficient for getting Labrad running again. These instructions can also be used to setup an independent Labrad testbed for debugging new servers, etc.
 
@@ -28,7 +28,7 @@ StandardError=syslog
 WantedBy=multi-user.target
 ```
 
-Above you'll want to set **username** to your Linux username. Set **password** to your desired Labrad password. `WorkingDirectory` should match the directory of your `labrad_tools` repo; `ExecStart` should have the path to your Labrad manager executable. You may also need to set the `JAVA_HOME` environment variable. To do this, add the following line to `/etc/environment/`: `JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/"` (the exact path will depend on your Java installation), and log out and back in to reload the environment variables.
+Above you'll want to set **username** to your Linux username. Set **password** to your desired Labrad password. `WorkingDirectory` should match the directory of your `labrad_tools` repo; `ExecStart` should have the path to your Labrad manager executable. You may also need to set the `JAVA_HOME` environment variable. To do this, add the following line to `/etc/environment/`: `JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/"` (the exact path will depend on your Java installation). Then log out and back in to reload the environment variables.
 
 4. Check that the service is working correctly. First, run `sudo systemctl daemon-reload` (this must be done every time a systemd service is modified). Next, run `sudo systemctl start labrad-manager.service` to start the service, and `sudo systemctl status labrad-manager.service` to check the status. You should see a green circle indicating that the service is active. There is a log that will tell you if any errors occurred when running the manager. Finally, run `sudo systemctl enable labrad-manager.service` to run the manager automatically on startup.
 
@@ -49,4 +49,4 @@ cxn.servers
 ```
 This should print a list of running servers (e.g., auth, manager, registry). If there are no errors, then you are good to go!
 
-7. Start your node. This is easy! Just do `python -m labrad.node`. To check, follow the directions in (6) again. You should see a new server appear in the list, with the name of `$LABRADNODE` (for example, if you set `LABRADNODE=test`, you should see a new server `node_test`).
+7. Start your node. This is easy! Just do `python -m labrad.node`. To check if it worked, follow the directions in (6) again. You should see a new server appear in the list, with the name of `$LABRADNODE` (for example, if you set `LABRADNODE=test`, you should see a new server `node_test`). You can now start servers on your new node.
