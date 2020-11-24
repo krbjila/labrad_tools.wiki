@@ -13,4 +13,12 @@ This assumes that you already have a Labrad manager running (see detailed instru
 * LABRAD_TLS=off
 On Windows, this can be done by searching "Edit system environment variables" and using the dialog that pops up. On Ubuntu, set the environment variables in `/etc/environment` (e.g., `LABRADNODE=mynode`), then log out and in to reload the environment variables.
 
-3. Run `python -m labrad.node`
+3. Run `python -m labrad.node`.
+
+4. You can check that the node is running properly using `ipython`. Run the following lines:
+```
+import labrad
+cxn = labrad.connect()
+cxn.servers
+```
+This should print out a list of running Labrad servers, including the name of your new node.
