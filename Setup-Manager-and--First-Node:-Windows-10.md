@@ -27,3 +27,7 @@ cxn.servers
 This should print a list of running servers (e.g., auth, manager, registry). If there are no errors, then you are good to go!
 
 6. Start your node. This is easy! Just do `python -m labrad.node`. To check if it worked, follow the directions in (6) again. You should see a new server appear in the list, with the name of the `LABRADNODE` environment variable (for example, if you set `LABRADNODE=test`, you should see a new server `node_test`). You can now start servers on your new node.
+
+Finally, we can optionally add the path to the `labrad_tools` folder to the Registry, so Labrad can automatically detect the available servers. This also allows us to start and stop several servers at once using `labrad_tools/nodecontrol` (as opposed to starting the python script for each server manually).
+
+7. [Adding a new path to the Registry](https://github.com/krbjila/labrad_tools/wiki/Adding-paths-to-the-registry).
