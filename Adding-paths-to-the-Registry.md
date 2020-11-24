@@ -26,6 +26,6 @@ You can do `r.get('directories')` to check that this worked.
 
 4. Finally, to check that everything is working, run:
 ```
-cxn.servers['your_node'].available_servers()
+cxn.servers['node_' + 'NAME_OF_YOUR_NODE'].available_servers()
 ```
 You should see a list of all the available servers in your `labrad_tools/` folder on the new node.
