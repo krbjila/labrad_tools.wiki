@@ -6,4 +6,4 @@ For more information see here:
 
 This is intended to be a brief and intuitive introduction to how Labrad is used in our experiment control system.
 
-Labrad (stylized "LabRAD", but we're lazy) is an "asynchronous client/server RPC system designed for scientific laboratories".
+Labrad (stylized "LabRAD", but we're lazy) is [described](https://github.com/labrad) as an "asynchronous client/server RPC system designed for scientific laboratories".
