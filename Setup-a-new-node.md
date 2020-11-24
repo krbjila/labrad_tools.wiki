@@ -22,3 +22,7 @@ cxn = labrad.connect()
 cxn.servers
 ```
 This should print out a list of running Labrad servers, including the name of your new node.
+
+Finally, we can optionally add the path to the `labrad_tools` folder to the Registry, so Labrad can automatically detect the available servers. This also allows us to start and stop several servers at once using `labrad_tools/nodecontrol` (as opposed to starting the python script for each server manually).
+
+5. [Adding a new path to the Registry]().
