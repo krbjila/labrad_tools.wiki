@@ -39,6 +39,7 @@ LABRADPASSWORD=your_labrad_password
 LABRADNODE=name_of_your_node
 LABRAD_TLS=off
 ```
+You'll need to log out and log back in again to load the new environment variables.
 
 6. Now, we should be able to check that Labrad is at least running correctly. Run `ipython` and then try the following:
 ```
@@ -48,4 +49,4 @@ cxn.servers
 ```
 This should print a list of running servers (e.g., auth, manager, registry). If there are no errors, then you are good to go!
 
-7. Start your node. This is easy! Just do `python -m labrad.node`.
+7. Start your node. This is easy! Just do `python -m labrad.node`. To check, follow the directions in (6) again. You should see a new server appear in the list, with the name of `$LABRADNODE` (for example, if you set `LABRADNODE=test`, you should see a new server `node_test`).
