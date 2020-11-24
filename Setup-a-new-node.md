@@ -1,0 +1,16 @@
+This is a quick guide to setting up a new Labrad node.
+
+This assumes that you already have a Labrad manager running (see detailed instructions for [Windows](https://github.com/krbjila/labrad_tools/wiki/Setup-Manager-and--First-Node:-Windows-10) or [Ubuntu](https://github.com/krbjila/labrad_tools/wiki/Setup-Manager-and-First-Node:-Ubuntu)).
+
+0. Make sure you're running Python 2 (at least for our current version of servers).
+
+1. Install Labrad: `pip install pylabrad`
+
+2. Set environment variables:
+* LABRADHOST: This should be the IP address of the computer running the Manager.
+* LABRADNODE: The name of your new node.
+* LABRADPASSWORD: The Labrad password (which was set when starting up the Manager).
+* LABRAD_TLS=off
+On Windows, this can be done by searching "Edit system environment variables" and using the dialog that pops up. On Ubuntu, set the environment variables in `/etc/environment` (e.g., `LABRADNODE=mynode`), then log out and in to reload the environment variables.
+
+3. Run `python -m labrad.node`
