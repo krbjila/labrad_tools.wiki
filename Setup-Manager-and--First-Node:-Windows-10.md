@@ -6,17 +6,17 @@ Currently, the Labrad manager is setup and running on the main control computer 
 
 1. Install pylabrad and anything other python packages you need: `pip install pylabrad`
 
-2. Install the [Labrad manager](https://github.com/labrad/scalabrad). To do this, download the latest version of the binary distribution [here](https://bintray.com/labrad/generic/scalabrad#files) and extract somewhere (e.g., `~/labrad`). The manager needs Java to run, so install Java if needed.
+2. Install the [Labrad manager](https://github.com/labrad/scalabrad). To do this, download the latest version of the binary distribution [here](https://bintray.com/labrad/generic/scalabrad#files) and extract somewhere (e.g., `C:\Users\username\Desktop\labrad`).
 
-3. Run the Labrad manager.
-
-4. Next, we need to configure a few environment variables. To do this, find "Edit system environment variables". Set the following environment variables:
+3. Next, we need to configure a few environment variables. To do this, find "Edit system environment variables". Set the following environment variables:
 ```
 LABRADHOST=localhost
 LABRADPASSWORD=your_labrad_password
 LABRADNODE=name_of_your_node
 LABRAD_TLS=off
 ```
+
+4. Run the Labrad manager (wherever you extracted the scalabrad distribution, plus `\bin\labrad.bat`).
 
 5. Now, we should be able to check that Labrad is at least running correctly. Run `ipython` and then try the following:
 ```
