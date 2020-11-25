@@ -6,4 +6,4 @@ For more information see here:
 
 This is intended to be a brief and intuitive introduction to how Labrad is used in our experiment control system.
 
-Labrad (stylized "LabRAD", but we're lazy) is an ["asynchronous client/server RPC system designed for scientific laboratories"](https://github.com/labrad). Basically, it provides a protocol for different instruments on the experiment to talk to each other asynchronously. **This is basically all it is**. Much of the code that we interact with while running the experiment (GUI's, `sequencer`, `conductor`, etc.) do not use Labrad, except when we need to send information to hardware.
+Labrad (stylized "LabRAD", but we're lazy) is an ["asynchronous client/server RPC system designed for scientific laboratories"](https://github.com/labrad). Basically, it provides a protocol for different instruments on the experiment to talk to each other asynchronously. Much of the code that we interact with while running the experiment (GUI's, `sequencer`, `conductor`, etc.) is mainly independent from Labrad, except when we need to send information between independent pieces of code.
